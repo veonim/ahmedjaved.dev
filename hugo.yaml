@@ -33,5 +33,5 @@ menu:
       url: /
       weight: 1
     - name: Blog
-      url: /blog/
+      url: https://blog.ahmedjaved.dev/
       weight: 2

@@ -1,7 +1,9 @@
 ---
-title: "Posts"
-layout: "archives"
+title: "Blog"
+layout: "redirect"
 url: "/blog/"
-summary: "A collection of all posts."
+redirect_to: "https://blog.ahmedjaved.dev/"
+sitemap:
+  disable: true
 ---
 
